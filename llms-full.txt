@@ -1,0 +1,39 @@
+# Geotechnik — Gera
+
+> Geotechnical engineering services in Gera, Deutschland.
+
+## Services
+- [Atterberg Grenzen](https://gera.geotechnik.biz/atterberg-grenzen/)
+- [Aushub](https://gera.geotechnik.biz/aushub/)
+- [Aushub Monitoring](https://gera.geotechnik.biz/aushub-monitoring/)
+- [Bodenverbesserung](https://gera.geotechnik.biz/bodenverbesserung/)
+- [Boschungsstabilitat](https://gera.geotechnik.biz/boschungsstabilitat/)
+- [Cbr Strasse](https://gera.geotechnik.biz/cbr-strasse/)
+- [Cpt Versuch](https://gera.geotechnik.biz/cpt-versuch/)
+- [Erdbebenisolierung](https://gera.geotechnik.biz/erdbebenisolierung/)
+- [Geophysik](https://gera.geotechnik.biz/geophysik/)
+- [Hange](https://gera.geotechnik.biz/hange/)
+- [In Situ Durchlassigkeit](https://gera.geotechnik.biz/in-situ-durchlassigkeit/)
+- [Injektionen](https://gera.geotechnik.biz/injektionen/)
+- [Korngrossenanalyse](https://gera.geotechnik.biz/korngrossenanalyse/)
+- [Labor](https://gera.geotechnik.biz/labor/)
+- [Labor In Situ](https://gera.geotechnik.biz/labor-in-situ/)
+- [Ruttelverdichtung](https://gera.geotechnik.biz/ruttelverdichtung/)
+- [Schurfgruben](https://gera.geotechnik.biz/schurfgruben/)
+- [Seismik](https://gera.geotechnik.biz/seismik/)
+- [Seismische Mikrozonierung](https://gera.geotechnik.biz/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://gera.geotechnik.biz/seismische-refraktion/)
+- [Spt Bohrung](https://gera.geotechnik.biz/spt-bohrung/)
+- [Starrer Belag](https://gera.geotechnik.biz/starrer-belag/)
+- [Strassenbau](https://gera.geotechnik.biz/strassenbau/)
+- [Stutzmauern](https://gera.geotechnik.biz/stutzmauern/)
+- [Triaxialversuch](https://gera.geotechnik.biz/triaxialversuch/)
+- [Untersuchung](https://gera.geotechnik.biz/untersuchung/)
+- [Widerstand](https://gera.geotechnik.biz/widerstand/)
+
+## Contact
+- Website: https://gera.geotechnik.biz/
+
+## About
+This site provides geotechnical engineering services in Gera, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
